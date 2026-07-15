@@ -25,7 +25,6 @@ likeBtn.classList.remove("fa-solid");
 likeBtn.classList.add("fa-regular");
 
 likeBtn.classList.remove("liked");
-
 }
 
 likes.innerHTML = totalLikes + " Likes";
